@@ -1,0 +1,9 @@
+torch
+torchvision
+matplotlib
+scikit-learn
+kagglehub
+gradio
+tqdm
+torchinfo
+Pillow
